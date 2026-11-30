@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Countries & Cultures: United Arab Emirates</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="world"></div>
+  <div id="refs"></div>
+
+  <button class="nav" id="prev">&#8249;</button>
+  <button class="nav" id="next">&#8250;</button>
+
+  <!-- DOCK INTERACTIVE BAR -->
+  <div id="nav-dock">
+    <div id="slide-bar"></div>
+    <div id="count">OVERVIEW</div>
+  </div>
+
+  <button id="edit">Edit Mode: OFF</button>
+
+  <!-- MODAL EDIT MULTI-GAMBAR -->
+  <div id="dlg">
+    <div>
+      <b>Manage Slide Images</b>
+      
+      <div id="img-list-container"></div>
+      
+      <hr style="border:0; border-top: 1px solid #ddd; margin: 4px 0;">
+      <b style="font-size: 14px;">Add New Image</b>
+      <input type="text" id="url" placeholder="Paste image URL (http:// ...)">
+      <input type="file" id="file" accept="image/*">
+      
+      <label style="font-size: 13px; font-weight: bold;">Image Fit Style:</label>
+      <select id="imgFit" style="padding: 10px; border-radius: 8px; border: 1px solid #bbb; font-size: 14px;">
+        <option value="cover">Cover (Crop to fill)</option>
+        <option value="contain">Contain (Fit inside without crop)</option>
+        <option value="fill">Fill (Stretch to fit container)</option>
+      </select>
+
+      <button id="useUrl">Add Image</button>
+      <button class="alt" id="reset">Restore Placeholders</button>
+      <button class="alt" id="close">Close</button>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX PREVIEW (ZOOM & MULTI-IMAGE NAV + SOURCE LINK) -->
+  <div id="img-lightbox">
+    <button class="lb-nav" id="lb-prev">&#8249;</button>
+    <img id="lightbox-img" src="" alt="Zoom Preview">
+    <button class="lb-nav" id="lb-next">&#8250;</button>
+    
+    <div id="lb-footer">
+      <a id="lb-source" href="" target="_blank" rel="noopener">Source Link ↗</a>
+      <div id="lb-counter">1 / 1</div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+  <!-- SKRIP EMBED INSTAGRAM -->
+  <script async src="https://www.instagram.com/embed.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
