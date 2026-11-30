@@ -1,33 +1,52 @@
-# 🇦🇪 UAE Slides — Spatial Interactive Presentation
+# 🇦🇪 UAE Culture & Etiquette — Interactive Spatial Presentation
 
-An interactive, canvas-based spatial presentation web application detailing the culture, history, and development of the **United Arab Emirates (UAE)**. Built with HTML5, CSS3, and modern Vanilla JavaScript, featuring smooth camera path navigation, dynamic local content editing, and multi-media Lightbox integration.
+Presentasi interaktif berbasis kanvas spasial 2D (*Spatial Slide Presentation*) mengenai profil negara, kebudayaan, makanan tradisional, gaya komunikasi, hingga etika profesional di **Uni Emirat Arab (UAE)**.
 
----
-
-## 🌟 Key Features
-
-* **Spatial Canvas & Camera Engine:** Smooth 2D camera transitions ($9600 \times 5800\text{ px}$ world coordinate system) with curved SVG path navigation between slide nodes.
-* **Interactive Dock Bar:** Glassmorphism bottom navigation bar for instant slide jumping, progress tracking, and slide overview.
-* **Overview & References Flow:** Starts with a clean overview map of the entire presentation canvas and seamlessly ends with an offset References panel.
-* **Multi-Media Image Gallery:** Supports 1–4+ images per slide card with automatic grid layout adaptation (Cover, Contain, Fill).
-* **Smart Lightbox Zoom & Source Detection:** Click any image in viewing mode for enlarged preview with auto-detected web source links (`Source: domain.com ↗`).
-* **Live In-Browser Edit Mode:** Dynamic text and image editing backed by `localStorage` persistence without requiring a backend server.
-* **Typing-Cursor Free Viewing:** Interactive elements disable editing text cursors and highlighting during presentation viewing.
+Proyek ini disusun untuk memenuhi tugas kelompok mata kuliah Bahasa Inggris / Etika Profesi — Kelas RE-4B, Jurusan Teknik Elektro, Politeknik Negeri Semarang.
 
 ---
 
-## 📁 Repository Structure
+## 👥 Anggota Kelompok (RE-4B)
 
-```text
-.
-├── Image/
-│   └── Base.svg         # SVG background canvas illustration
-├── css/
-│   └── style.css        # Core glassmorphism dock, layout, & presentation styles
-├── data/
-│   └── slides.json      # Slide data content and node path coordinates
-├── js/
-│   └── app.js           # Spatial camera engine, DOM builder, & interaction logic
-├── .gitignore           # Git ignore configurations
-├── index.html           # Main HTML entry point
-└── README.md            # Project documentation
+* **Andra Akhmat Maulana** (4.34.23.1.06)
+* **Oryza Ilyas Aryaduta** (4.34.23.1.19)
+* **Rafi Raditya Wicaksana** (4.34.23.1.20)
+* **Ragil Setyawan** (4.34.23.1.21)
+* **Wahyu Nugroho** (4.34.23.1.26)
+
+---
+
+## 🌐 Cara Akses Presentasi (Live Web)
+
+Presentasi dapat langsung diakses secara online tanpa perlu instalasi apapun:
+
+👉 **[Buka Presentasi UAE Slides (GitHub Pages)](https://oryza-tech.github.io/UAE-Slides/)**
+
+### 🎮 Kontrol & Navigasi:
+* **Navigasi Kibor:** Gunakan tombol `Panah Kanan` / `Space` / `PageDown` untuk maju, dan `Panah Kiri` / `PageUp` untuk mundur.
+* **Interactive Dock Bar:** Klik blok navigasi di bagian bawah layar untuk melompat langsung ke slide tertentu (`Overview` $\rightarrow$ `Slide 1-8` $\rightarrow$ `References`).
+* **Lightbox Zoom:** Klik pada gambar slide saat viewing mode untuk memperbesar gambar (*zoom preview*) dan melihat link sumber asli (*Source Link ↗*). Tekan `Escape` untuk menutup.
+
+---
+
+## ✏️ Panduan Edit Mode (Local Edit)
+
+Fitur ini digunakan jika ingin mengubah teks atau mencoba gambar baru secara langsung di browser **tanpa mengubah kodingan**:
+
+1. Klik tombol **`Edit Mode: OFF`** di pojok kanan bawah hingga berubah menjadi **`Edit Mode: ON`**.
+2. **Edit Teks:** Klik langsung pada judul atau poin-poin tulisan slide untuk mengetik ulang.
+3. **Manage Gambar:** Klik pada kotak gambar slide untuk membuka modal penambahan/penghapusan gambar atau mengubah gaya *fit* gambar (*Cover*, *Contain*, *Fill*).
+4. Klik **`Edit Mode: ON`** kembali untuk mematikan mode edit dan lanjut berpresentasi.
+
+> **Catatan:** Perubahan lewat *Edit Mode* ini disimpan di `localStorage` browser laptop masing-masing (hanya berpengaruh di perangkat lokalmu dan tidak mengubah tampilan web publik).
+
+---
+
+## 🛠️ Panduan Edit Global (Permanen untuk Semua Anggota)
+
+Jika ingin memperbarui materi slide, menambah foto resmi, atau memperbaiki tulisan **secara permanen** agar tampil di web publik GitHub Pages:
+
+### 1. Clone Repositori
+```bash
+git clone [https://github.com/Oryza-tech/UAE-Slides.git](https://github.com/Oryza-tech/UAE-Slides.git)
+cd UAE-Slides
