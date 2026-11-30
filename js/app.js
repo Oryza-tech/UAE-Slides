@@ -64,18 +64,38 @@ document.addEventListener('DOMContentLoaded', async () => {
     return i > 0 && i < 34 ? `<b>${b.slice(0, i + 1)}</b>${b.slice(i + 1)}` : b;
   }
 
-  // Multi-Image Loader
+// Multi-Image Loader (Dengan Fallback ke slides.json)
   function getSlideImgs(slideIdx) {
     const raw = localStorage.getItem(LS + 'imgs_' + slideIdx);
     if (raw) {
-      try { return JSON.parse(raw); } catch (e) {}
+      try { 
+        const parsed = JSON.parse(raw);
+        if (parsed && parsed.length > 0) return parsed;
+      } catch (e) {}
     }
     const oldSrc = localStorage.getItem(LS + 'img' + slideIdx);
     const oldFit = localStorage.getItem(LS + 'fit' + slideIdx) || 'cover';
     if (oldSrc) {
       return [{ url: oldSrc, fit: oldFit }];
     }
-    return [];
+    // FALLBACK: Ambil dari slides.json jika localStorage tidak punya data
+    return (S[slideIdx] && S[slideIdx].imgs) ? S[slideIdx].imgs : [];
+  }// Multi-Image Loader (Dengan Fallback ke slides.json)
+  function getSlideImgs(slideIdx) {
+    const raw = localStorage.getItem(LS + 'imgs_' + slideIdx);
+    if (raw) {
+      try { 
+        const parsed = JSON.parse(raw);
+        if (parsed && parsed.length > 0) return parsed;
+      } catch (e) {}
+    }
+    const oldSrc = localStorage.getItem(LS + 'img' + slideIdx);
+    const oldFit = localStorage.getItem(LS + 'fit' + slideIdx) || 'cover';
+    if (oldSrc) {
+      return [{ url: oldSrc, fit: oldFit }];
+    }
+    // FALLBACK: Ambil dari slides.json jika localStorage tidak punya data
+    return (S[slideIdx] && S[slideIdx].imgs) ? S[slideIdx].imgs : [];
   }
 
   function saveSlideImgs(slideIdx, imgsArray) {
@@ -271,8 +291,9 @@ document.addEventListener('DOMContentLoaded', async () => {
     r.onload = () => addImageToSlide(r.result);
     r.readAsDataURL(f);
   };
-  document.getElementById('reset').onclick = () => {
-    saveSlideImgs(activeSlideIdx, []);
+ document.getElementById('reset').onclick = () => {
+    localStorage.removeItem(LS + 'imgs_' + activeSlideIdx);
+    localStorage.removeItem(LS + 'img' + activeSlideIdx);
     renderEditImgList();
     renderGallery(document.querySelector(`.img-gallery[data-i="${activeSlideIdx}"]`));
   };
