@@ -1,8 +1,7 @@
 # 🇦🇪 UAE Culture & Etiquette — Interactive Spatial Presentation
 
-Presentasi interaktif berbasis kanvas spasial 2D (*Spatial Slide Presentation*) mengenai profil negara, kebudayaan, makanan tradisional, gaya komunikasi, hingga etika profesional di **Uni Emirat Arab (UAE)**.
+Presentasi interaktif berbasis kanvas spasial 2D (*Spatial Slide Presentation*) mengenai profil negara, kebudayaan, makanan tradisional, gaya komunikasi, hingga etika di **Uni Emirat Arab (UAE)**.
 
-Proyek ini disusun untuk memenuhi tugas kelompok mata kuliah Bahasa Inggris — Kelas RE-4B, Jurusan Teknik Elektro, Politeknik Negeri Semarang.
 
 ## 🌐 Cara Akses Presentasi (Live Web)
 
