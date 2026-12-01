@@ -4,18 +4,6 @@ Presentasi interaktif berbasis kanvas spasial 2D (*Spatial Slide Presentation*) 
 
 Proyek ini disusun untuk memenuhi tugas kelompok mata kuliah Bahasa Inggris — Kelas RE-4B, Jurusan Teknik Elektro, Politeknik Negeri Semarang.
 
----
-
-## 👥 Anggota Kelompok (RE-4B)
-
-* **Andra Akhmat Maulana** (4.34.23.1.06)
-* **Oryza Ilyas Aryaduta** (4.34.23.1.19)
-* **Rafi Raditya Wicaksana** (4.34.23.1.20)
-* **Ragil Setyawan** (4.34.23.1.21)
-* **Wahyu Nugroho** (4.34.23.1.26)
-
----
-
 ## 🌐 Cara Akses Presentasi (Live Web)
 
 Presentasi dapat langsung diakses secara online tanpa perlu instalasi apapun:
